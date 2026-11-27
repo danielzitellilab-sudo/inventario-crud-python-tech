@@ -11,8 +11,7 @@
 #   main.py           -> menu principal (este archivo)
 #   inventario.db     -> base de datos (se crea sola si no existe)
 #
-# Requisitos: Python 3.10+ (usa match/case).
-# colorama es opcional:  pip install colorama
+# Colorama es opcional
 
 import os
 
@@ -115,9 +114,9 @@ def main():
             case _:
                 mensaje_error("La opcion ingresada no es valida, intente de nuevo")
 
-        print()  # linea en blanco para separar cada operacion del menu siguiente
+        print() 
 
 
-# Solo ejecuta el programa si el archivo se corre directamente (no si se importa)
+# Solo ejecuta el programa si el archivo se corre directamente
 if __name__ == "__main__":
     main()
